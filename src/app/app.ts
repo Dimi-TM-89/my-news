@@ -1,14 +1,14 @@
 //app.ts
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { ArticleComponent } from './article-component/article-component';
+import { MenuComponent } from './menu-component/menu-component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, ArticleComponent],
+  imports: [RouterOutlet, MenuComponent],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
-export class AppComponent {
+export class App {
   protected readonly title = signal('my-news');
 }
